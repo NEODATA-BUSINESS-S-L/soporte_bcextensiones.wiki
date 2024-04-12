@@ -1,6 +1,3 @@
-¡Claro que sí! Aquí tienes un ejemplo de página de bienvenida para tu sitio wiki en GitHub:
-
----
 
 # Bienvenido al Wiki de las extensiones que hemos desarrollado para Business central
 
