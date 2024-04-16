@@ -1,1 +1,0 @@
-BC - Configuración cuentas contables multidígito
